@@ -48,7 +48,8 @@
 - [ ] Choisir les foodtrucks des midis pour le samedi et dimanche
 - [ ] Contacter le prestataire pour la transcription
 - [ ] Conférences
-  - [ ] Choisir les conférences [CD]
+  - [ ] Voter pour les conférences [CD]
+  - [ ] Choisir les conférences
   - [ ] Faire le programme [Guillaume]
   - [ ] Contacter les conférenciers
 - [ ] Affiches
