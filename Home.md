@@ -1,4 +1,4 @@
-## 6 mois avant
+## Janvier − Mai
 
 - [x] Choix des lieux
 - [x] Choix de la date
@@ -38,7 +38,7 @@
   - [x] Choisir le prestataire pour la captation [Guillaume]
   - [x] Choisir le prestataire pour la transcription [CD]
 
-## Octobre
+## Début octobre
 
 - [ ] Inscriptions
   - [ ] Ouvrir les inscriptions [Guillaume]
