@@ -58,7 +58,9 @@
   - [ ] Poser les affiches
 - [ ] Choisir le petit-déjeuner [Guillaume]
 - [ ] Acheter les gobelets [Rémy]
-- [ ] Acheter les t-shirts
+- [ ] T-shirts
+  - [ ] Estimer le nombre par taille [Guillaume]
+  - [ ] Acheter
 - [ ] Acheter les badges et tours de cou [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [ ] Organiser la logistique avec les sponsors pour les stands
