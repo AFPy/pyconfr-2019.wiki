@@ -64,8 +64,8 @@
 
 - [ ] Organiser la logistique avec l'université
 - [ ] Préparer la liste de courses
-  - [ ] Nourriture
-  - [ ] Boissons
+  - [ ] Nourriture [Guillaume]
+  - [ ] Boissons [Guillaume]
   - [ ] Connectique
   - [ ] Matériel réseau
   - [ ] Matériel électrique
