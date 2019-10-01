@@ -40,7 +40,9 @@
 
 ## Octobre
 
-- [ ] Ouvrir les inscriptions [Guillaume]
+- [ ] Inscriptions
+  - [ ] Ouvrir les inscriptions [Guillaume]
+  - [ ] Communiquer sur l'ouverture [Guillaume]
 - [ ] Organiser la livraison et le stockage [Guillaume]
 - [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
 - [ ] Choisir les foodtrucks des midis pour le samedi et dimanche
@@ -75,6 +77,7 @@
   - [ ] Fléchage interne
   - [ ] Fléchage externe
   - [ ] Badges
+- [ ] Fermer les inscriptions [Guillaume]
 
 ## Mercredi 30 octobre
 
