@@ -64,6 +64,7 @@
 - [ ] Acheter les badges et tours de cou [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [ ] Organiser la logistique avec les sponsors pour les stands
+- [ ] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale
 
 ## Du 20 au 30 octobre
 
@@ -88,6 +89,8 @@
   - [ ] Fléchage interne
   - [ ] Fléchage externe
   - [ ] Badges
+  - [ ] Liste des adhérents [Guillaume]
+  - [ ] Documents de l'assemblée générale
 - [ ] Fermer les inscriptions [Guillaume]
 
 ## Mercredi 30 octobre
@@ -127,4 +130,5 @@
 
 ## Dimanche 3 novembre
 
+- [ ] Animer l'assemblée générale
 - [ ] Réceptionner le petit-déjeuner
