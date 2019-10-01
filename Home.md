@@ -1,0 +1,100 @@
+## 6 mois avant
+
+- [x] Choix des lieux
+- [x] Choix de la date
+
+## Juin − Juillet
+
+- [x] Site
+  - [x] Logo + charte graphique
+  - [x] Mettre à jour la carte
+  - [x] Publier le site
+- [x] Mettre à jour le site de PyCon-fr
+  - [x] Préparer le dossier de sponsoring
+  - [x] Choisir les dates de début et de fin pour l'appel à conférence
+- [x] Avoir l'équipe d'orga qui relise et valide le contenu du site
+- [x] Appel à proposition de présentations et ateliers
+- [x] Appel à sponsors
+- [x] Appel à contribution
+- [x] Déterminer les équipes utiles
+- [x] Choisir les goodies
+- [x] Recenser les modes de transports
+- [x] Devis gardiennage
+- [ ] Communication locale
+- [x] Communication nationale
+- [ ] Contacter les associations locales d'étudiants
+- [x] Choisir les bourses acceptées
+
+## Août − Septembre
+
+- [x] Keynotes
+  - [x] Lister les conférencier.e.s [Victor]
+  - [x] Choisir les conférencier.e.s [CD]
+  - [x] Contacter les conférencier.e.s [Victor]
+- [x] Repas de samedi soir
+  - [x] Choisir le lieu [Guillaume]
+  - [x] Choisir le traiteur [Guillaume]
+- [x] Captation et transcription
+  - [x] Choisir le prestataire pour la captation [Guillaume]
+  - [x] Choisir le prestataire pour la transcription [CD]
+
+## Octobre
+
+- [ ] Ouvrir les inscriptions [Guillaume]
+- [ ] Organiser la livraison et le stockage [Guillaume]
+- [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
+- [ ] Choisir les foodtrucks des midis pour le samedi et dimanche
+- [ ] Contacter le prestataire pour la transcription
+- [ ] Conférences
+  - [ ] Choisir les conférences [CD]
+  - [ ] Faire le programme [Guillaume]
+  - [ ] Contacter les conférenciers
+- [ ] Affiches
+  - [ ] Faire les affiches [Annabelle]
+  - [ ] Imprimer les affiches
+  - [ ] Poser les affiches
+- [ ] Choisir le petit-déjeuner [Guillaume]
+- [ ] Acheter les gobelets [Rémy]
+- [ ] Acheter les t-shirts
+- [ ] Acheter les badges et tours de cou [Julien]
+- [ ] Mettre la publicité sur Read the Docs [Julien]
+
+## La semaine d'avant, du 23 au 30 octobre
+
+- [ ] Préparer la liste de courses
+- [ ] Imprimer
+  - [ ] Programme
+  - [ ] Code de conduite
+  - [ ] Fléchage interne
+  - [ ] Fléchage externe
+  - [ ] Badges
+
+## Mercredi 30 octobre
+
+- [ ] Poser le fléchage
+  - [ ] Fléchage interne
+  - [ ] Fléchage externe
+
+## Jeudi 31 octobre
+
+- [ ] Mettre en place les badges
+- [ ] Afficher le programme des sprints
+- [ ] Poser l'affichage sur les salles de sprint
+  - [ ] Nom du sprint
+  - [ ] Code de conduite
+  - [ ] Ne pas manger
+
+## Vendredi 1er novembre
+
+## Samedi 2 novembre
+
+- [ ] Recevoir le petit-déjeuner
+- [ ] Afficher le programme des conférences
+- [ ] Poser l'affichage sur les salles
+  - [ ] Programme
+  - [ ] Code de conduite
+  - [ ] Ne pas manger
+
+## Dimanche 3 novembre
+
+- [ ] Recevoir le petit-déjeuner
