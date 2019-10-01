@@ -58,6 +58,7 @@
 - [ ] Acheter les t-shirts
 - [ ] Acheter les badges et tours de cou [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
+- [ ] Organiser la logistique avec les sponsors pour les stands
 
 ## La semaine d'avant, du 23 au 30 octobre
 
@@ -68,6 +69,7 @@
   - [ ] Fléchage interne
   - [ ] Fléchage externe
   - [ ] Badges
+- [ ] Organiser la logistique avec l'université
 
 ## Mercredi 30 octobre
 
