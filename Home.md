@@ -71,9 +71,10 @@
   - [ ] Connectique
   - [ ] Matériel réseau
   - [ ] Matériel électrique
+- [ ] Valider le programme avec tous les intervenants
 - [ ] Imprimer
-  - [ ] Programme
   - [ ] Code de conduite
+  - [ ] Ne pas manger
   - [ ] Fléchage interne
   - [ ] Fléchage externe
   - [ ] Badges
@@ -98,6 +99,10 @@
 ## Vendredi 1er novembre
 
 **C'est un jour férié.**
+
+- [ ] Imprimer le programme
+  - [ ] Par salle
+  - [ ] Global
 
 ## Samedi 2 novembre
 
