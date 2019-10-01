@@ -62,17 +62,23 @@
 
 ## La semaine d'avant, du 23 au 30 octobre
 
+- [ ] Organiser la logistique avec l'université
 - [ ] Préparer la liste de courses
+  - [ ] Nourriture
+  - [ ] Boissons
+  - [ ] Connectique
+  - [ ] Matériel réseau
+  - [ ] Matériel électrique
 - [ ] Imprimer
   - [ ] Programme
   - [ ] Code de conduite
   - [ ] Fléchage interne
   - [ ] Fléchage externe
   - [ ] Badges
-- [ ] Organiser la logistique avec l'université
 
 ## Mercredi 30 octobre
 
+- [ ] Faire les courses
 - [ ] Poser le fléchage
   - [ ] Fléchage interne
   - [ ] Fléchage externe
@@ -88,6 +94,8 @@
 
 ## Vendredi 1er novembre
 
+**C'est un jour férié.**
+
 ## Samedi 2 novembre
 
 - [ ] Recevoir le petit-déjeuner
@@ -96,6 +104,8 @@
   - [ ] Programme
   - [ ] Code de conduite
   - [ ] Ne pas manger
+- [ ] Organiser la logistique du repas du soir
+- [ ] Réceptionner le repas du soir
 
 ## Dimanche 3 novembre
 
