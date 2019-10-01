@@ -65,7 +65,7 @@
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [ ] Organiser la logistique avec les sponsors pour les stands
 
-## La semaine d'avant, du 23 au 30 octobre
+## Du 20 au 30 octobre
 
 - [ ] Organiser la logistique avec l'université
 - [ ] Bénévoles
