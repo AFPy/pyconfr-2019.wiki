@@ -115,7 +115,7 @@
   - [ ] Programme
   - [ ] Code de conduite
   - [ ] Ne pas manger
-- [ ] Organiser la logistique du repas du soir
+- [ ] Organiser la logistique du repas du soir [Guillaume]
 - [ ] Réceptionner le repas du soir
 
 ## Dimanche 3 novembre
