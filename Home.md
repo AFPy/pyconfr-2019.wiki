@@ -109,7 +109,7 @@
 
 ## Samedi 2 novembre
 
-- [ ] Recevoir le petit-déjeuner
+- [ ] Réceptionner le petit-déjeuner
 - [ ] Afficher le programme des conférences
 - [ ] Poser l'affichage sur les salles
   - [ ] Programme
@@ -120,4 +120,4 @@
 
 ## Dimanche 3 novembre
 
-- [ ] Recevoir le petit-déjeuner
+- [ ] Réceptionner le petit-déjeuner
