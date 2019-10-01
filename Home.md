@@ -68,6 +68,9 @@
 ## La semaine d'avant, du 23 au 30 octobre
 
 - [ ] Organiser la logistique avec l'université
+- [ ] Bénévoles
+  - [ ] Organiser les rôles des bénévoles
+  - [ ] Contacter les bénévoles
 - [ ] Préparer la liste de courses
   - [ ] Nourriture [Guillaume]
   - [ ] Boissons [Guillaume]
