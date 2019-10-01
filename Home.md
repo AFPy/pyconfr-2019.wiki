@@ -71,6 +71,9 @@
 - [ ] Bénévoles
   - [ ] Organiser les rôles des bénévoles
   - [ ] Contacter les bénévoles
+- [ ] Diversité
+  - [ ] Choisir les membres du comité de diversité
+  - [ ] Contacter les membres
 - [ ] Préparer la liste de courses
   - [ ] Nourriture [Guillaume]
   - [ ] Boissons [Guillaume]
@@ -80,6 +83,7 @@
 - [ ] Valider le programme avec tous les intervenants
 - [ ] Imprimer
   - [ ] Code de conduite
+  - [ ] Diversité
   - [ ] Ne pas manger
   - [ ] Fléchage interne
   - [ ] Fléchage externe
