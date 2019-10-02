@@ -42,7 +42,7 @@
 
 - [ ] Inscriptions
   - [ ] Ouvrir les inscriptions [Guillaume]
-  - [ ] Communiquer sur l'ouverture
+  - [ ] Communiquer sur l'ouverture (et sur le repas du samedi)
 - [x] Organiser la livraison pour l'AFPy [Marc]
 - [ ] Organiser la livraison et le stockage pour les sponsors [Guillaume]
 - [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
