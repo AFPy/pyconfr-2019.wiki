@@ -61,7 +61,7 @@
 - [ ] Acheter les gobelets [Rémy]
 - [ ] T-shirts
   - [ ] Estimer le nombre par taille [Guillaume]
-  - [ ] Acheter
+  - [ ] Acheter [Jules]
 - [ ] Acheter les badges et tours de cou [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [ ] Organiser la logistique avec les sponsors pour les stands
