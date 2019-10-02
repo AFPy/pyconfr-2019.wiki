@@ -103,33 +103,44 @@
 
 ## Jeudi 31 octobre
 
+- [ ] Ouvrir les accès
 - [ ] Mettre en place les badges
 - [ ] Afficher le programme des sprints
 - [ ] Poser l'affichage sur les salles de sprint
   - [ ] Nom du sprint
   - [ ] Code de conduite
   - [ ] Ne pas manger
+- [ ] Fermer les accès
 
 ## Vendredi 1er novembre
 
 **C'est un jour férié.**
 
+- [ ] Ouvrir les accès
 - [ ] Imprimer le programme
   - [ ] Par salle
   - [ ] Global
+- [ ] Fermer les accès
 
 ## Samedi 2 novembre
 
+- [ ] Ouvrir les accès
 - [ ] Réceptionner le petit-déjeuner
 - [ ] Afficher le programme des conférences
 - [ ] Poser l'affichage sur les salles
   - [ ] Programme
   - [ ] Code de conduite
   - [ ] Ne pas manger
+- [ ] Fermer les accès
+- [ ] Ouvrir l'accès du repas
 - [ ] Organiser la logistique du repas du soir [Guillaume]
 - [ ] Réceptionner le repas du soir
+- [ ] Fermer les accès au repas
+
 
 ## Dimanche 3 novembre
 
+- [ ] Ouvrir les accès
 - [ ] Animer l'assemblée générale
 - [ ] Réceptionner le petit-déjeuner
+- [ ] Fermer les accès
