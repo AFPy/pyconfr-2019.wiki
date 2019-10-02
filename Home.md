@@ -64,12 +64,12 @@
   - [ ] Acheter [Jules]
 - [ ] Acheter les badges et tours de cou [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
-- [ ] Organiser la logistique avec les sponsors pour les stands
 - [ ] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale
 
 ## Du 20 au 30 octobre
 
 - [ ] Organiser la logistique avec l'université
+- [ ] Organiser la logistique avec les sponsors pour les stands [Guillaume]
 - [ ] Bénévoles
   - [ ] Organiser les rôles des bénévoles
   - [ ] Contacter les bénévoles
