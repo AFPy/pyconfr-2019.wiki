@@ -45,7 +45,7 @@
   - [ ] Communiquer sur l'ouverture
 - [ ] Organiser la livraison et le stockage [Guillaume]
 - [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
-- [ ] Choisir les foodtrucks des midis pour le samedi et dimanche
+- [ ] Choisir les foodtrucks des midis pour le samedi et dimanche [Marc]
 - [ ] Contacter le prestataire pour la transcription
 - [ ] Conférences
   - [ ] Voter pour les conférences [CD]
