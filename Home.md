@@ -58,14 +58,14 @@
   - [ ] Imprimer les affiches
   - [ ] Poser les affiches
 - [ ] Choisir le petit-déjeuner [Guillaume]
-- [ ] Acheter les gobelets [Rémy]
+- [x] Acheter les gobelets [Rémy]
 - [ ] T-shirts
   - [ ] Estimer le nombre par taille [Guillaume]
   - [ ] Acheter [Jules]
 - [ ] Acheter les badges et tours de cou [Julien, Guillaume]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
-- [ ] Commander les stickers [Jules]
-- [ ] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale [Marc]
+- [x] Commander les stickers [Jules]
+- [x] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale [Marc]
 
 ## Du 20 au 30 octobre
 
