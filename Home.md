@@ -62,6 +62,7 @@
   - [ ] Estimer le nombre par taille [Guillaume]
   - [ ] Acheter [Jules]
 - [ ] Acheter les badges et tours de cou [Julien, Guillaume]
+- [x] Acheter les rubans de badges [Mdk]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [x] Commander les stickers [Jules]
 - [x] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale [Marc]
