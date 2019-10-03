@@ -19,7 +19,6 @@
 - [x] Déterminer les équipes utiles
 - [x] Choisir les goodies
 - [x] Recenser les modes de transports
-- [x] Devis gardiennage
 - [ ] Communication locale
 - [x] Communication nationale
 - [ ] Contacter les associations locales d'étudiants
