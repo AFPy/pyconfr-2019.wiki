@@ -70,6 +70,7 @@
 ## Du 20 au 30 octobre
 
 - [ ] Organiser la logistique avec l'université
+- [ ] Organiser la logistique avec les foodtrucks
 - [ ] Organiser la logistique avec les sponsors pour les stands [Guillaume]
 - [ ] Bénévoles
   - [ ] Organiser les rôles des bénévoles
