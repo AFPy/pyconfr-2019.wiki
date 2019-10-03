@@ -50,7 +50,7 @@
 - [ ] Contacter le prestataire pour la transcription
 - [ ] Conférences
   - [ ] Voter pour les conférences [CD]
-  - [ ] Choisir les conférences
+  - [ ] Choisir les conférences [Jules, Guillaume]
   - [ ] Faire le programme [Guillaume]
   - [ ] Contacter les conférenciers
 - [ ] Affiches
@@ -64,6 +64,7 @@
   - [ ] Acheter [Jules]
 - [ ] Acheter les badges et tours de cou [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
+- [ ] Commander les stickers [Jules]
 - [ ] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale
 
 ## Du 20 au 30 octobre
