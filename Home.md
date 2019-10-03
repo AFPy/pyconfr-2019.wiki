@@ -65,7 +65,7 @@
 - [ ] Acheter les badges et tours de cou [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [ ] Commander les stickers [Jules]
-- [ ] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale
+- [ ] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale [Marc]
 
 ## Du 20 au 30 octobre
 
