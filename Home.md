@@ -48,7 +48,7 @@
 - [ ] Choisir les foodtrucks des midis pour le samedi et dimanche [Marc]
 - [ ] Contacter le prestataire pour la transcription
 - [ ] Conférences
-  - [ ] Voter pour les conférences [CD]
+  - [x] Voter pour les conférences [CD]
   - [ ] Choisir les conférences [Jules, Guillaume]
   - [ ] Faire le programme [Guillaume]
   - [ ] Contacter les conférenciers
@@ -61,7 +61,7 @@
 - [ ] T-shirts
   - [ ] Estimer le nombre par taille [Guillaume]
   - [ ] Acheter [Jules]
-- [ ] Acheter les badges et tours de cou [Julien, Guillaume]
+- [x] Acheter les badges et tours de cou [Julien, Guillaume]
 - [x] Acheter les rubans de badges [Mdk]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [x] Commander les stickers [Jules]
