@@ -102,6 +102,7 @@
 - [ ] Poser le fléchage
   - [ ] Fléchage interne
   - [ ] Fléchage externe
+- [ ] Préparer les t-shirts précommandés
 
 ## Jeudi 31 octobre
 
