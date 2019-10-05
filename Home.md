@@ -49,9 +49,9 @@
 - [ ] Contacter le prestataire pour la transcription
 - [ ] Conférences
   - [x] Voter pour les conférences [CD]
-  - [ ] Choisir les conférences [Jules, Guillaume]
+  - [x] Choisir les conférences [Jules, Guillaume]
   - [ ] Faire le programme [Guillaume]
-  - [ ] Contacter les conférenciers [Guillaume]
+  - [x] Contacter les conférenciers [Guillaume]
 - [ ] Affiches
   - [ ] Faire les affiches [Annabelle]
   - [ ] Imprimer les affiches
