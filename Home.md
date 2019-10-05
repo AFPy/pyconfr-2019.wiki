@@ -46,7 +46,7 @@
 - [ ] Organiser la livraison et le stockage pour les sponsors [Guillaume]
 - [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
 - [ ] Choisir les foodtrucks des midis pour le samedi et dimanche [Marc]
-- [ ] Contacter le prestataire pour la transcription
+- [ ] Contacter le prestataire pour la transcription [Lucien, Pierre]
 - [ ] Conférences
   - [x] Voter pour les conférences [CD]
   - [x] Choisir les conférences [Jules, Guillaume]
