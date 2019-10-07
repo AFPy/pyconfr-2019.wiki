@@ -47,10 +47,10 @@
 - [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
 - [ ] Choisir les foodtrucks des midis pour le samedi et dimanche [Marc]
 - [ ] Contacter le prestataire pour la transcription [Lucien, Pierre]
-- [ ] Conférences
+- [x] Conférences
   - [x] Voter pour les conférences [CD]
   - [x] Choisir les conférences [Jules, Guillaume]
-  - [ ] Faire le programme [Guillaume]
+  - [x] Faire le programme [Guillaume]
   - [x] Contacter les conférenciers [Guillaume]
 - [ ] Affiches
   - [ ] Faire les affiches [Annabelle]
@@ -113,6 +113,7 @@
   - [ ] Nom du sprint
   - [ ] Code de conduite
   - [ ] Ne pas manger
+- [ ] Afficher l'inscription aux présentations éclair
 - [ ] Fermer les accès
 
 ## Vendredi 1er novembre
