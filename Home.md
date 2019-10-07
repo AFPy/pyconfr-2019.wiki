@@ -41,7 +41,7 @@
 
 - [ ] Inscriptions
   - [ ] Ouvrir les inscriptions [Guillaume]
-  - [ ] Communiquer sur l'ouverture (et sur le repas du samedi)
+  - [ ] Communiquer sur l'ouverture (et sur le repas du samedi) [Julien]
 - [x] Organiser la livraison pour l'AFPy [Marc]
 - [ ] Organiser la livraison et le stockage pour les sponsors [Guillaume]
 - [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
@@ -62,7 +62,7 @@
   - [ ] Estimer le nombre par taille [Guillaume]
   - [ ] Acheter [Jules]
 - [x] Acheter les badges et tours de cou [Julien, Guillaume]
-- [x] Acheter les rubans de badges [Mdk]
+- [x] Acheter les rubans de badges [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [x] Commander les stickers [Jules]
 - [x] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale [Marc]
