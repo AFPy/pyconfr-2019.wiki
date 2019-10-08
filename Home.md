@@ -96,10 +96,10 @@
   - [ ] Badges
   - [ ] Liste des adhérents [Guillaume]
   - [ ] Documents de l'assemblée générale
-- [ ] Fermer les inscriptions [Guillaume]
 
 ## Mercredi 30 octobre
 
+- [ ] Fermer les inscriptions [Guillaume]
 - [ ] Faire les courses
 - [ ] Poser le fléchage
   - [ ] Fléchage interne
@@ -150,3 +150,12 @@
 - [ ] Animer l'assemblée générale
 - [ ] Réceptionner le petit-déjeuner
 - [ ] Fermer les accès à l'université
+
+
+## Novembre
+
+- [ ] Mettre à jour le site
+- [ ] Vidéos
+  - [ ] Mettre en ligne
+  - [ ] Mettre à jour le site
+  - [ ] Communiquer
