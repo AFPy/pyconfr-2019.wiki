@@ -39,14 +39,16 @@
 
 ## Début octobre
 
-- [ ] Inscriptions
+- [x] Inscriptions
   - [x] Ouvrir les inscriptions [Guillaume]
-  - [ ] Communiquer sur l'ouverture (et sur le repas du samedi) [Julien]
+  - [x] Communiquer sur l'ouverture [Julien]
 - [x] Organiser la livraison pour l'AFPy [Marc]
-- [ ] Organiser la livraison et le stockage pour les sponsors [Guillaume]
+- [x] Organiser la livraison et le stockage pour les sponsors [Guillaume]
 - [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
 - [ ] Choisir les foodtrucks des midis pour le samedi et dimanche [Marc]
-- [ ] Contacter le prestataire pour la transcription [Lucien, Pierre]
+- [ ] Transcription
+  - [x] Contacter le prestataire [Lucien, Pierre]
+  - [ ] Signer avec le prestataire [Guillaume]
 - [x] Conférences
   - [x] Voter pour les conférences [CD]
   - [x] Choisir les conférences [Jules, Guillaume]
@@ -106,7 +108,7 @@
 
 ## Jeudi 31 octobre
 
-- [ ] Ouvrir les accès
+- [ ] Ouvrir les accès à l'université
 - [ ] Mettre en place les badges
 - [ ] Afficher le programme des sprints
 - [ ] Poser l'affichage sur les salles de sprint
@@ -114,28 +116,28 @@
   - [ ] Code de conduite
   - [ ] Ne pas manger
 - [ ] Afficher l'inscription aux présentations éclair
-- [ ] Fermer les accès
+- [ ] Fermer les accès à l'université
 
 ## Vendredi 1er novembre
 
 **C'est un jour férié.**
 
-- [ ] Ouvrir les accès
+- [ ] Ouvrir les accès à l'université
 - [ ] Imprimer le programme
   - [ ] Par salle
   - [ ] Global
-- [ ] Fermer les accès
+- [ ] Fermer les accès à l'université
 
 ## Samedi 2 novembre
 
-- [ ] Ouvrir les accès
+- [ ] Ouvrir les accès à l'université
 - [ ] Réceptionner le petit-déjeuner
 - [ ] Afficher le programme des conférences
 - [ ] Poser l'affichage sur les salles
   - [ ] Programme
   - [ ] Code de conduite
   - [ ] Ne pas manger
-- [ ] Fermer les accès
+- [ ] Fermer les accès à l'université
 - [ ] Ouvrir l'accès du repas
 - [ ] Organiser la logistique du repas du soir [Guillaume]
 - [ ] Réceptionner le repas du soir
@@ -144,7 +146,7 @@
 
 ## Dimanche 3 novembre
 
-- [ ] Ouvrir les accès
+- [ ] Ouvrir les accès à l'université
 - [ ] Animer l'assemblée générale
 - [ ] Réceptionner le petit-déjeuner
-- [ ] Fermer les accès
+- [ ] Fermer les accès à l'université
