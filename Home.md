@@ -67,6 +67,7 @@
 - [x] Acheter les rubans de badges [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
 - [x] Commander les stickers [Jules]
+- [ ] Envoyer la convocation à l'assemblée générale le 19 octobre [Marc]
 - [x] Communiquer sur la nécessité d'adhérer avant le 19 octobre pour voter à l'assemblée générale [Marc]
 
 ## Du 20 au 30 octobre
