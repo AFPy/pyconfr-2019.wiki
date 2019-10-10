@@ -44,10 +44,11 @@
   - [x] Communiquer sur l'ouverture [Julien]
 - [x] Organiser la livraison pour l'AFPy [Marc]
 - [x] Organiser la livraison et le stockage pour les sponsors [Guillaume]
-- [ ] Déterminer le matériel disponible sur place [Lucien, Pierre]
+- [ ] Déterminer le matériel électrique disponible sur place [Marc]
 - [ ] Choisir les foodtrucks des midis pour le samedi et dimanche [Marc]
 - [ ] Transcription
   - [x] Contacter le prestataire [Lucien, Pierre]
+  - [ ] Régler les problèmes de projections [Lucien, Pierre]
   - [ ] Signer avec le prestataire [Guillaume]
 - [x] Conférences
   - [x] Voter pour les conférences [CD]
