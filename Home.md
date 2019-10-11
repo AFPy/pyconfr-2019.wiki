@@ -56,7 +56,7 @@
   - [x] Faire le programme [Guillaume]
   - [x] Contacter les conférenciers [Guillaume]
 - [ ] Affiches
-  - [ ] Faire les affiches [Annabelle]
+  - [x] Faire les affiches [Annabelle]
   - [ ] Imprimer les affiches
   - [ ] Poser les affiches
 - [ ] Choisir le petit-déjeuner [Guillaume]
