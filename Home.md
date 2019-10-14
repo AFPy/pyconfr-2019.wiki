@@ -74,21 +74,22 @@
 
 ## Du 20 au 30 octobre
 
-- [ ] Organiser la logistique avec l'université
+- [ ] Organiser la logistique avec l'université [Marc]
 - [ ] Organiser la logistique avec les foodtrucks
 - [ ] Organiser la logistique avec les sponsors pour les stands [Guillaume]
+- [ ] Organiser le réseau [Marc]
 - [ ] Bénévoles
-  - [ ] Organiser les rôles des bénévoles
-  - [ ] Contacter les bénévoles
+  - [ ] Organiser les rôles des bénévoles [Jules]
+  - [ ] Contacter les bénévoles [Jules]
 - [ ] Diversité
-  - [ ] Choisir les membres du comité de diversité
-  - [ ] Contacter les membres
+  - [ ] Choisir les membres du comité de diversité [Victor]
+  - [ ] Contacter les membres [Victor]
 - [ ] Préparer la liste de courses
   - [ ] Nourriture [Guillaume]
   - [ ] Boissons [Guillaume]
-  - [ ] Connectique
-  - [ ] Matériel réseau
-  - [ ] Matériel électrique
+  - [ ] Connectique [Marc]
+  - [ ] Matériel réseau [Marc]
+  - [ ] Matériel électrique [Marc]
 - [ ] Valider le programme avec tous les intervenants [Guillaume]
 - [ ] Imprimer
   - [ ] Code de conduite
@@ -115,6 +116,7 @@
 - [ ] Organiser la logistique avec le petit-déjeuner [Guillaume]
 - [ ] Organiser la logistique du repas du soir [Guillaume]
 - [ ] Organiser la logistique avec la captation
+- [ ] Organiser la logistique avec la transcription [Lucien]
 - [ ] Mettre en place les badges
 - [ ] Afficher le programme des sprints
 - [ ] Poser l'affichage sur les salles de sprint
