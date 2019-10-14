@@ -55,6 +55,7 @@
   - [x] Choisir les conférences [Jules, Guillaume]
   - [x] Faire le programme [Guillaume]
   - [x] Contacter les conférenciers [Guillaume]
+- [ ] Contacter des associations d'étudiants
 - [ ] Affiches
   - [x] Faire les affiches [Annabelle]
   - [ ] Imprimer les affiches
@@ -79,7 +80,6 @@
 - [ ] Bénévoles
   - [ ] Organiser les rôles des bénévoles
   - [ ] Contacter les bénévoles
-  - [ ] Contacter des associations d'étudiants
 - [ ] Diversité
   - [ ] Choisir les membres du comité de diversité
   - [ ] Contacter les membres
