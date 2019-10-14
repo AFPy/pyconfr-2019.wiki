@@ -89,7 +89,7 @@
   - [ ] Connectique
   - [ ] Matériel réseau
   - [ ] Matériel électrique
-- [ ] Valider le programme avec tous les intervenants
+- [ ] Valider le programme avec tous les intervenants [Guillaume]
 - [ ] Imprimer
   - [ ] Code de conduite
   - [ ] Diversité
@@ -112,6 +112,8 @@
 ## Jeudi 31 octobre
 
 - [ ] Ouvrir les accès à l'université
+- [ ] Organiser la logistique avec le petit-déjeuner [Guillaume]
+- [ ] Organiser la logistique avec la captation
 - [ ] Mettre en place les badges
 - [ ] Afficher le programme des sprints
 - [ ] Poser l'affichage sur les salles de sprint
