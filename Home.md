@@ -79,6 +79,7 @@
 - [ ] Bénévoles
   - [ ] Organiser les rôles des bénévoles
   - [ ] Contacter les bénévoles
+  - [ ] Contacter des associations d'étudiants
 - [ ] Diversité
   - [ ] Choisir les membres du comité de diversité
   - [ ] Contacter les membres
