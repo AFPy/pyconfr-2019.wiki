@@ -113,6 +113,7 @@
 
 - [ ] Ouvrir les accès à l'université
 - [ ] Organiser la logistique avec le petit-déjeuner [Guillaume]
+- [ ] Organiser la logistique du repas du soir [Guillaume]
 - [ ] Organiser la logistique avec la captation
 - [ ] Mettre en place les badges
 - [ ] Afficher le programme des sprints
@@ -144,7 +145,6 @@
   - [ ] Ne pas manger
 - [ ] Fermer les accès à l'université
 - [ ] Ouvrir l'accès du repas
-- [ ] Organiser la logistique du repas du soir [Guillaume]
 - [ ] Réceptionner le repas du soir
 - [ ] Fermer les accès au repas
 
@@ -152,7 +152,7 @@
 ## Dimanche 3 novembre
 
 - [ ] Ouvrir les accès à l'université
-- [ ] Animer l'assemblée générale
+- [ ] Animer l'assemblée générale [Marc]
 - [ ] Réceptionner le petit-déjeuner
 - [ ] Fermer les accès à l'université
 
