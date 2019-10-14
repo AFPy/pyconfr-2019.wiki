@@ -92,14 +92,15 @@
   - [ ] Matériel électrique [Marc]
 - [ ] Valider le programme avec tous les intervenants [Guillaume]
 - [ ] Imprimer
-  - [ ] Code de conduite
-  - [ ] Diversité
-  - [ ] Ne pas manger
-  - [ ] Fléchage interne
-  - [ ] Fléchage externe
-  - [ ] Badges
+  - [ ] Code de conduite [Guillaume]
+  - [ ] Diversité [Guillaume]
+  - [ ] Ne pas manger [Jules]
+  - [ ] Fléchage interne [Jules]
+  - [ ] Fléchage externe [Jules]
+  - [ ] Badges [Jules]
+  - [ ] Plannings par salle [Guillaume]
   - [ ] Liste des adhérents [Guillaume]
-  - [ ] Documents de l'assemblée générale
+  - [ ] Documents de l'assemblée générale [Marc]
 
 ## Mercredi 30 octobre
 
