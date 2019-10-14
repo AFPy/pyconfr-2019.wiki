@@ -59,11 +59,11 @@
   - [x] Faire les affiches [Annabelle]
   - [ ] Imprimer les affiches
   - [ ] Poser les affiches
-- [ ] Choisir le petit-déjeuner [Guillaume]
+- [x] Choisir le petit-déjeuner [Guillaume]
 - [x] Acheter les gobelets [Rémy]
-- [ ] T-shirts
-  - [ ] Estimer le nombre par taille [Guillaume]
-  - [ ] Acheter [Jules]
+- [x] T-shirts
+  - [x] Estimer le nombre par taille [Guillaume]
+  - [x] Acheter [Jules]
 - [x] Acheter les badges et tours de cou [Julien, Guillaume]
 - [x] Acheter les rubans de badges [Julien]
 - [ ] Mettre la publicité sur Read the Docs [Julien]
