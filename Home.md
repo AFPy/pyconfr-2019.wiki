@@ -58,8 +58,8 @@
 - [ ] Contacter des associations d'étudiants
 - [ ] Affiches
   - [x] Faire les affiches [Annabelle]
-  - [ ] Imprimer les affiches
-  - [ ] Poser les affiches
+  - [ ] Imprimer les affiches [Marc]
+  - [ ] Poser les affiches [Marc]
 - [x] Choisir le petit-déjeuner [Guillaume]
 - [x] Acheter les gobelets [Rémy]
 - [x] T-shirts
