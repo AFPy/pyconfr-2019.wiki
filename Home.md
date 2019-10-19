@@ -115,7 +115,8 @@
 
 - [ ] Ouvrir les accès à l'université
 - [ ] Organiser la logistique avec le petit-déjeuner [Guillaume]
-- [ ] Organiser la logistique du repas du soir [Guillaume]
+- [ ] Organiser la logistique du repas du samedi soir [Guillaume]
+- [ ] Choisir les salles des ateliers et les mettre sur le calendrier [Guillaume]
 - [ ] Organiser la logistique avec la captation
 - [ ] Organiser la logistique avec la transcription [Lucien]
 - [ ] Mettre en place les badges
