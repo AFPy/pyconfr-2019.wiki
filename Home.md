@@ -101,10 +101,10 @@
   - [ ] Plannings par salle [Guillaume]
   - [ ] Liste des adhérents [Guillaume]
   - [ ] Documents de l'assemblée générale [Marc]
+- [ ] Fermer les inscriptions le 28 [Guillaume]
 
 ## Mercredi 30 octobre
 
-- [ ] Fermer les inscriptions [Guillaume]
 - [ ] Faire les courses
 - [ ] Poser le fléchage
   - [ ] Fléchage interne
