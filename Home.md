@@ -45,7 +45,7 @@
 - [x] Organiser la livraison pour l'AFPy [Marc]
 - [x] Organiser la livraison et le stockage pour les sponsors [Guillaume]
 - [ ] Déterminer le matériel électrique disponible sur place [Marc]
-- [ ] Choisir les foodtrucks des midis pour le samedi et dimanche [Marc]
+- [x] Choisir les foodtrucks des midis pour le samedi et dimanche [Marc]
 - [ ] Transcription
   - [x] Contacter le prestataire [Lucien, Pierre]
   - [ ] Régler les problèmes de projections [Lucien, Pierre]
