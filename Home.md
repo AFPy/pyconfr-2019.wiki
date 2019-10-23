@@ -103,6 +103,7 @@
   - [ ] Plannings par salle [Guillaume]
   - [ ] Liste des adhérents [Guillaume]
   - [ ] Documents de l'assemblée générale [Marc]
+- [ ] Lister 5 ordinateurs disponibles pour les présentations
 - [ ] Fermer les inscriptions le 28 [Guillaume]
 
 ## Mercredi 30 octobre
