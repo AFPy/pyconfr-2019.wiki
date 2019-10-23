@@ -103,7 +103,7 @@
   - [ ] Plannings par salle [Guillaume]
   - [ ] Liste des adhérents [Guillaume]
   - [ ] Documents de l'assemblée générale [Marc]
-- [ ] Lister 5 ordinateurs disponibles pour les présentations
+- [ ] Lister 5 ordinateurs disponibles pour les présentations [Julien]
 - [ ] Fermer les inscriptions le 28 [Guillaume]
 
 ## Mercredi 30 octobre
@@ -113,6 +113,7 @@
   - [ ] Fléchage interne
   - [ ] Fléchage externe
 - [ ] Préparer les t-shirts précommandés
+- [ ] Choisir des maîtres de cérémonie pour chaque salle
 
 ## Jeudi 31 octobre
 
