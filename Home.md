@@ -98,6 +98,7 @@
   - [ ] Fléchage interne [Jules]
   - [ ] Fléchage externe [Jules]
   - [ ] Badges [Jules]
+  - [ ] Affiches [Jules]
   - [ ] Plannings par salle [Guillaume]
   - [ ] Liste des adhérents [Guillaume]
   - [ ] Documents de l'assemblée générale [Marc]
