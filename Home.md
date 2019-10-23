@@ -84,6 +84,7 @@
 - [ ] Diversité
   - [ ] Choisir les membres du comité de diversité [Victor]
   - [ ] Contacter les membres [Victor]
+  - [ ] Mettre en place un numéro temporaire [Victor]
 - [ ] Préparer la liste de courses
   - [ ] Nourriture [Guillaume]
   - [ ] Boissons [Guillaume]
