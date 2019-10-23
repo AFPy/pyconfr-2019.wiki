@@ -55,7 +55,7 @@
   - [x] Choisir les conférences [Jules, Guillaume]
   - [x] Faire le programme [Guillaume]
   - [x] Contacter les conférenciers [Guillaume]
-- [ ] Contacter des associations d'étudiants [Pierre]
+- [ ] Contacter des associations d'étudiants
 - [ ] Affiches
   - [x] Faire les affiches [Annabelle]
   - [ ] Imprimer les affiches [Marc]
