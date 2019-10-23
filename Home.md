@@ -91,7 +91,7 @@
   - [ ] Connectique [Marc]
   - [ ] Matériel réseau [Marc]
   - [ ] Matériel électrique [Marc]
-- [ ] Valider le programme avec tous les intervenants [Guillaume]
+- [x] Valider le programme avec tous les intervenants [Guillaume]
 - [ ] Imprimer
   - [ ] Code de conduite [Guillaume]
   - [ ] Diversité [Guillaume]
