@@ -86,8 +86,8 @@
   - [ ] Contacter les membres [Victor]
   - [ ] Mettre en place un/des numéro(s) temporaire(s) [Victor]
 - [ ] Préparer la liste de courses
-  - [ ] Nourriture [Guillaume]
-  - [ ] Boissons [Guillaume]
+  - [x] Nourriture [Guillaume]
+  - [x] Boissons [Guillaume]
   - [ ] Connectique [Marc]
   - [ ] Matériel réseau [Marc]
   - [ ] Matériel électrique [Marc]
