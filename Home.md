@@ -75,22 +75,22 @@
 ## Du 20 au 30 octobre
 
 - [ ] Organiser la logistique avec l'université [Marc]
-- [ ] Organiser la logistique avec les foodtrucks
-- [ ] Organiser la logistique avec les sponsors pour les stands [Guillaume]
+- [ ] Organiser la logistique avec les foodtrucks [Marc]
+- [x] Organiser la logistique avec les sponsors pour les stands [Guillaume]
 - [ ] Organiser le réseau [Marc]
 - [ ] Bénévoles
   - [ ] Organiser les rôles des bénévoles [Jules]
   - [ ] Contacter les bénévoles [Jules]
-- [ ] Diversité
-  - [ ] Choisir les membres du comité de diversité [Victor]
-  - [ ] Contacter les membres [Victor]
-  - [ ] Mettre en place un/des numéro(s) temporaire(s) [Victor]
-- [ ] Préparer la liste de courses
+- [x] Diversité
+  - [x] Choisir les membres du comité de diversité [Victor]
+  - [x] Contacter les membres [Victor]
+  - [x] Mettre en place un/des numéro(s) temporaire(s) [Victor]
+- [x] Préparer la liste de courses
   - [x] Nourriture [Guillaume]
   - [x] Boissons [Guillaume]
-  - [ ] Connectique [Marc]
-  - [ ] Matériel réseau [Marc]
-  - [ ] Matériel électrique [Marc]
+  - [x] Connectique [Marc]
+  - [x] Matériel réseau [Marc]
+  - [x] Matériel électrique [Marc]
 - [x] Valider le programme avec tous les intervenants [Guillaume]
 - [ ] Imprimer
   - [x] Code de conduite + diversité [Guillaume]
@@ -111,16 +111,16 @@
 - [ ] Poser le fléchage
   - [ ] Fléchage interne
   - [ ] Fléchage externe
-- [ ] Préparer les t-shirts précommandés
-- [ ] Choisir des maîtres de cérémonie pour chaque salle
 
 ## Jeudi 31 octobre
 
 - [ ] Ouvrir les accès à l'université
+- [ ] Choisir des maîtres de cérémonie pour chaque salle
+- [ ] Préparer les t-shirts précommandés
 - [ ] Organiser la logistique avec le petit-déjeuner [Guillaume]
 - [ ] Organiser la logistique du repas du samedi soir [Guillaume]
 - [ ] Choisir les salles des ateliers et les mettre sur le calendrier [Guillaume]
-- [ ] Organiser la logistique avec la captation
+- [ ] Organiser la logistique avec la captation [Guillaume]
 - [ ] Organiser la logistique avec la transcription [Lucien]
 - [ ] Mettre en place les badges
 - [ ] Afficher le programme des sprints
@@ -128,6 +128,7 @@
   - [ ] Nom du sprint
   - [ ] Code de conduite
   - [ ] Ne pas manger
+  - [ ] Planning
 - [ ] Afficher l'inscription aux présentations éclair
 - [ ] Fermer les accès à l'université
 
