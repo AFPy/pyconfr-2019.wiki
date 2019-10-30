@@ -7,3 +7,4 @@ Cocher les cases pour ce qui est acheté ou en cours d'achat.
 - [ ] 10 bouteilles d'eau plate / eau pétillante
 - [ ] 10 bouteilles de sodas
 - [ ] 150 verres en plastique
+- [ ] 2 tire-bouchons / décapsuleurs
