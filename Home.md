@@ -99,7 +99,7 @@
   - [ ] Fléchage externe [Jules]
   - [ ] Badges [Jules]
   - [ ] Affiches [Jules]
-  - [ ] Plannings par salle [Guillaume]
+  - [x] Plannings par salle [Guillaume]
   - [x] Liste des adhérents [Guillaume]
   - [ ] Documents de l'assemblée générale [Marc]
 - [ ] Lister 5 ordinateurs disponibles pour les présentations [Julien]
