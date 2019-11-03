@@ -23,6 +23,8 @@
 - [x] Communication nationale
 - [ ] Contacter les associations locales d'étudiants
 - [x] Choisir les bourses acceptées
+- [ ] Contacter PyLadies
+- [ ] Contacter la PSF pour sponsoring
 
 ## Août − Septembre
 
